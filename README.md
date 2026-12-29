@@ -37,6 +37,13 @@
 
 ## 产物
 
+预编译产物同时发布在 GitHub Release：
+
+- [box64（AArch64 glibc）](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/box64)
+- [box86（armhf glibc）](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/box86)
+- [SHA256SUMS](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/SHA256SUMS)
+- [BUILD-INFO.md](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/BUILD-INFO.md)
+
 | 文件 | 架构 | 运行时 |
 | --- | --- | --- |
 | `dist/box64` | AArch64 | glibc（含 Dynarec、Box32） |
