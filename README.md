@@ -1,6 +1,6 @@
 # box86-box64（glibc 构建）
 
-本仓库是 **box86** 与 **box64** 官方项目最新源码的复刻快照，并提供面向 glibc 的构建脚本和预编译产物。
+本仓库是 **box86** 与 **box64** 官方项目最新源码的复刻快照，并提供面向 glibc 的构建脚本和预编译产物；不是 ptitSeb 的官方仓库。
 
 - box64 上游：<https://github.com/ptitSeb/box64>（`main`，提交 `e2738036`，2026-12-27，版本 0.4.5）
 - box86 上游：<https://github.com/ptitSeb/box86>（`master`，提交 `bb716a2a`，2026-10-20，版本 0.3.9）
