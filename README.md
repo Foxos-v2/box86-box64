@@ -2,14 +2,14 @@
 
 本仓库是 **box86** 与 **box64** 官方项目最新源码的复刻快照，并提供面向 glibc 的构建脚本和预编译产物；不是 ptitSeb 的官方仓库。
 
-- box64 上游：<https://github.com/ptitSeb/box64>（`main`，提交 `e2738036`，2026-12-27，版本 0.4.5）
+- box64 上游：<https://github.com/ptitSeb/box64>（`v0.4.6`，提交 `585183f5`，2026-12-30，版本 0.4.6）
 - box86 上游：<https://github.com/ptitSeb/box86>（`master`，提交 `bb716a2a`，2026-10-20，版本 0.3.9）
-- 导入日期：2026-12-29
+- 导入日期：2026-12-31
 - 仓库维护：Foxos-v2
 
 两个项目的完整源码分别位于 [`box64/`](box64) 和 [`box86/`](box86)，上游的 README、LICENSE、docs 和构建配置均原样保留。
 
-> 由于源码以快照方式导入、没有携带上游 Git 历史，构建出的程序版本后缀为 `nogit`（例如 `v0.4.5 nogit`）。实际上游提交以上表为准。
+> 由于源码以快照方式导入、没有携带上游 Git 历史，构建出的程序版本后缀为 `nogit`（例如 `v0.4.6 nogit`）。实际上游提交以上表为准。
 
 ## 构建为 glibc
 
@@ -39,6 +39,9 @@
 
 预编译产物同时发布在 GitHub Release：
 
+- [box64-0.4.6.tar.xz](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.6/box64-0.4.6.tar.xz)（box64 0.4.6，AArch64 glibc）
+- [box64-0.4.6 BUILD-INFO.md](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.6/BUILD-INFO.md)
+- [box64-0.4.6 SHA256SUMS](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.6/SHA256SUMS)
 - [box64（AArch64 glibc）](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/box64)
 - [box86（armhf glibc）](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/box86)
 - [SHA256SUMS](https://github.com/Foxos-v2/box86-box64/releases/download/v0.4.5-box86-0.3.9/SHA256SUMS)
@@ -46,6 +49,7 @@
 
 | 文件 | 架构 | 运行时 |
 | --- | --- | --- |
+| `box64-0.4.6.tar.xz` | AArch64 | glibc（含 Dynarec、Box32） |
 | `dist/box64` | AArch64 | glibc（含 Dynarec、Box32） |
 | `dist/box86` | ARMv8（armhf） | glibc（含 Dynarec） |
 | `dist/SHA256SUMS` | - | 校验和 |
